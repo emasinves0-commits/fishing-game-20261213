@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAKEDEBT — every fish you land raises the lake debt</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <h1>LAKEDEBT</h1>
+      <p>every fish you land raises the lake debt — the next fights harder and pays more</p>
+    </div>
+    <div id="topstats"></div>
+  </header>
+
+  <main id="stage">
+    <aside id="leftpanel" class="panel"></aside>
+    <section id="lakewrap">
+      <canvas id="lake" width="960" height="600"></canvas>
+      <div id="banner"></div>
+      <div id="catchcard"></div>
+      <div id="overlay"></div>
+    </section>
+    <aside id="rightpanel" class="panel"></aside>
+  </main>
+
+  <footer id="bottombar">
+    <div id="ticker"></div>
+    <div id="controls">
+      <span><b>1–8</b> spot</span><span><b>Q/E</b> lure</span><span><b>R</b> rod</span>
+      <span><b>B</b> bait</span><span><b>SPACE hold/release</b> cast · hook · reel</span>
+      <span><b>←/→</b> brace a surge</span><span><b>K</b> keep</span><span><b>L</b> release</span>
+      <span><b>T</b> shop &amp; log</span><span><b>N</b> next day</span><span><b>M</b> mute</span>
+    </div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
